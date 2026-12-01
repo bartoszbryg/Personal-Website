@@ -24,7 +24,7 @@ jobs:
 
       - name: Stamp last-updated date
         run: |
-          DATE=$(date '+%B %d, %Y')
+          DATE=$(date '+%B %-d, %Y')
           sed -i "s|id=\"last-updated-date\">[^<]*|id=\"last-updated-date\">$DATE|" index.html
 
       - uses: actions/configure-pages@v4
