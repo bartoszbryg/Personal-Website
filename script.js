@@ -2,57 +2,56 @@
 const NODE_DATA = {
   hpc: {
     title: 'High Performance Computing',
-    desc: 'I build and optimize parallel algorithms on multi-node HPC clusters using Chapel, MPI, and Arkouda — achieving orders-of-magnitude speedups on billion-edge graphs.',
+    desc: 'I build and tune parallel algorithms on multi-node HPC clusters with Chapel, Open MPI and OpenMP, on graphs with billions of edges.',
     links: [
-      { label: 'Arkouda-NJIT GitHub', icon: 'fab fa-github', url: 'https://github.com/Bears-R-Us/arkouda-njit/tree/cm' }
+      { label: 'Arkouda-NJIT on GitHub', icon: 'fab fa-github', url: 'https://github.com/Bears-R-Us/arkouda-njit' }
     ]
   },
   'parallel-graph': {
     title: 'Parallel Graph Algorithms',
-    desc: 'My published work introduces HiPerMotif — a hybrid-parallel subgraph isomorphism algorithm validated on a 147M-edge human cortex connectome with 3–10× improvements over state-of-the-art.',
+    desc: 'HiPerMotif, our parallel subgraph search algorithm, runs up to 66× faster than leading solvers and was the only tested method to process the 147M-edge H01 human brain connectome.',
     links: [
-      { label: 'HiPerMotif Paper — IEEE HPEC 2025', icon: 'fas fa-file-alt', url: 'https://arxiv.org/abs/2507.04130' },
-      { label: 'GitHub Branch', icon: 'fab fa-github', url: 'https://github.com/Bears-R-Us/arkouda-njit/tree/HiPerMotif-Paper' }
+      { label: 'HiPerMotif paper (IEEE HPEC 2025)', icon: 'fas fa-file-alt', url: 'https://arxiv.org/abs/2507.04130' },
+      { label: 'GitHub branch', icon: 'fab fa-github', url: 'https://github.com/Bears-R-Us/arkouda-njit/tree/HiPerMotif-Paper' }
     ]
   },
   'large-scale': {
     title: 'Large-Scale Graph Analytics',
-    desc: 'I contribute to Arachne — a graph analytics framework built on Arkouda — designing algorithms and data structures for billion-edge analysis on distributed HPC systems.',
+    desc: 'I contribute to Arachne, an open-source graph analytics framework built on Arkouda, working on algorithms and data structures for billion-edge graphs on distributed systems.',
     links: [
-      { label: 'Arkouda-NJIT GitHub', icon: 'fab fa-github', url: 'https://github.com/Bears-R-Us/arkouda-njit/tree/cm' }
+      { label: 'Arkouda-NJIT on GitHub', icon: 'fab fa-github', url: 'https://github.com/Bears-R-Us/arkouda-njit' }
     ]
   },
   distributed: {
     title: 'Distributed Programming',
-    desc: 'I implemented a distributed aggregation framework prototype in Chapel with HPE, achieving a 76× speedup — and presented the results as a talk at ChapelCon 2025.',
+    desc: 'With Hewlett Packard Enterprise, I co-developed a multi-node BFS in Chapel that runs 76× faster than its previous version by aggregating communication. The work was presented at ChapelCon \'25.',
     links: [
-      { label: 'Arkouda-NJIT GitHub (cm branch)', icon: 'fab fa-github', url: 'https://github.com/Bears-R-Us/arkouda-njit/tree/cm' },
-      { label: 'Chapel CopyAggregation Module', icon: 'fab fa-github', url: 'https://github.com/chapel-lang/chapel/blob/main/modules/packages/CopyAggregation.chpl' },
-      { label: 'Aggregation Framework PDF', icon: 'fas fa-file-pdf', url: './slides/Toward_A_General_Aggregation_Framework_In_Chapel.pdf' }
+      { label: 'ChapelCon \'25 slides', icon: 'fas fa-file-alt', url: 'https://chapel-lang.org/ChapelCon/2025/2025-10-08-Custom-Aggregators.pdf' }
     ]
   },
   algorithm: {
-    title: 'Algorithm Design',
-    desc: 'I design scalable algorithms for real-world graph datasets — from community detection on neural connectomes to fraud detection in large-scale blockchain transaction graphs.',
+    title: 'Algorithm Design to Solve Real-World Dataset Problems',
+    desc: 'I design scalable algorithms for real graph data, from community detection in citation networks and pattern search in brain connectomes to fraud detection in blockchain transaction graphs.',
     links: [
-      { label: 'Arkouda-NJIT GitHub (Cluster_Analysis)', icon: 'fab fa-github', url: 'https://github.com/Bears-R-Us/arkouda-njit/tree/Cluster_Analysis' },
-      { label: 'CAM Project Slides', icon: 'fas fa-file-powerpoint', url: './slides/CAM Project Presentation.pptx' }
+      { label: 'Cluster_Analysis branch', icon: 'fab fa-github', url: 'https://github.com/Bears-R-Us/arkouda-njit/tree/Cluster_Analysis' },
+      { label: 'CAM project slides', icon: 'fas fa-file-powerpoint', url: 'https://view.officeapps.live.com/op/view.aspx?src=https://www.bartoszbryg.com/slides/CAM-Project-Presentation.pptx' }
     ]
   },
   ml: {
-    title: 'Machine Learning & AI',
-    desc: 'I apply ML and AI to graph analytics and anomaly detection — from GNNs for fraud detection to LangGraph multi-agent pipelines and a full-cycle prediction app deployed on AWS.',
+    title: 'Machine Learning & AI Systems',
+    desc: 'I work on machine learning for graph data and on the systems that make AI reliable at scale. At NJIT, I compute exact structural features that make graph neural networks more expressive (IEEE HPEC 2026). At ETH Zürich\'s SPCL, I lead the benchmarking of GraphSeek, an LLM agent for graph analytics.',
     links: [
-      { label: 'ML Project GitHub', icon: 'fab fa-github', url: 'https://github.com/bartoszbryg/machine-learning-project' }
+      { label: 'GraphSeek on arXiv', icon: 'fas fa-file-alt', url: 'https://arxiv.org/abs/2602.11052' },
+      { label: 'HPEC 2026 paper', icon: 'fas fa-file-alt', url: 'https://davidbader.net/publication/2026-dbb/' }
     ]
   },
   community: {
     title: 'Network Community Detection',
-    desc: 'I developed optimized parallel WCC algorithms scaling to 2B+ edge graphs in under 10 minutes on 128 cores — with two co-authored research papers from this work.',
+    desc: 'We scaled well-connected community detection to graphs with over 2 billion edges in under 10 minutes on 128 cores. I co-designed and built the distributed-memory executor, and two co-authored papers came from this work.',
     links: [
-      { label: 'WCC Optimization Paper', icon: 'fas fa-file-alt', url: 'https://arxiv.org/abs/2509.02590' },
-      { label: 'WCC Extreme Scale Paper', icon: 'fas fa-file-alt', url: 'https://doi.org/10.21203/rs.3.rs-8991284/v1' },
-      { label: 'IKC Presentation', icon: 'fas fa-file-powerpoint', url: './slides/IKC Presentation.pptx' }
+      { label: 'Applied Network Science paper', icon: 'fas fa-file-alt', url: 'https://doi.org/10.1007/s41109-026-00818-y' },
+      { label: 'Complex Networks paper', icon: 'fas fa-file-alt', url: 'https://arxiv.org/abs/2509.02590' },
+      { label: 'IKC presentation', icon: 'fas fa-file-powerpoint', url: 'https://view.officeapps.live.com/op/view.aspx?src=https://www.bartoszbryg.com/slides/IKC-Presentation.pptx' }
     ]
   }
 };
@@ -88,7 +87,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const a = document.createElement('a');
         a.href = link.url;
         a.target = '_blank';
-        a.rel = 'noopener';
+        a.rel = 'noopener noreferrer';
         a.className = 'node-btn node-btn--primary';
         a.innerHTML = `<i class="${link.icon}"></i><span>${link.label}</span>`;
         linksContainer.appendChild(a);
