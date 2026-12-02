@@ -70,7 +70,7 @@
                 <p>New Jersey Institute of Technology<br>Albert Dorman Honors College</p>
                 <ul class="highlights">
                     <li>Research at ETH Zürich SPCL and NJIT's Institute for Data Science</li>
-                    <li>Five peer-reviewed papers</li>
+                    <li>Four peer-reviewed papers</li>
                     <li>Creator of Recallith</li>
                     <li>Dean's List every semester</li>
                     <li>NCAA Division I swimmer</li>
@@ -80,10 +80,10 @@
             <div class="right-panel">
                 <h2>About Me</h2>
                 <p>I'm Bartosz Bryg, a senior studying Computer Science at NJIT with a minor in Drones and Robotics. I'm part of the Albert Dorman Honors College and compete as an NCAA Division I swimmer, experiences that have strengthened my discipline, resilience, and ability to perform under pressure.</p>
-                <p>At NJIT's Institute for Data Science, I research high-performance graph algorithms for large-scale network analysis with PhD researchers and faculty. At ETH Zürich's Scalable Parallel Computing Laboratory (SPCL), I lead the benchmarking of GraphSeek, an AI agent that answers questions about large graph databases in plain language. My work covers distributed graph analytics, scalable community detection, and AI-driven data analysis. It has led to five peer-reviewed papers and collaborations with the University of Illinois Urbana-Champaign (UIUC) and Hewlett Packard Enterprise (HPE), and our methods have been applied to Harvard's H01 human brain connectome. In 2025 I received the Grace Hopper AI Research Institute Undergraduate Research Award.</p>
+                <p>At NJIT's Institute for Data Science, I research high-performance graph algorithms for large-scale network analysis with PhD researchers and faculty. At ETH Zürich's Scalable Parallel Computing Laboratory (SPCL), I lead the benchmarking of GraphSeek, an AI agent that answers questions about large graph databases in plain language. My work covers distributed graph analytics, scalable community detection, and AI-driven data analysis. It has led to four peer-reviewed papers, a preprint presented at ChapelCon '25, and collaborations with the University of Illinois Urbana-Champaign (UIUC) and Hewlett Packard Enterprise (HPE), and our methods have been applied to Harvard's H01 human brain connectome. In 2025 I received the Grace Hopper AI Research Institute Undergraduate Research Award.</p>
                 <p>My interests span high-performance computing, scalable algorithms, AI, distributed systems, and backend engineering. I enjoy building systems end to end, but I'm especially drawn to the large-scale infrastructure users never directly see, the kind that quietly powers everything behind the scenes.</p>
                 <p>Whether it's distributed graph frameworks, fraud detection pipelines, REST APIs, or ML systems, I'm drawn to solving hard engineering problems with elegant and scalable solutions, particularly where performance, architecture, and practical impact meet. Outside the lab, I designed, built and shipped Recallith, a local-first AI memory app that is now in public beta.</p>
-                <p>Along the way, I've co-authored papers at IEEE HPEC, the SC workshops, and in the journal Applied Network Science, and our work was presented at ChapelCon '25. For me, the most exciting part of engineering is turning complex ideas into systems that are fast, reliable, and built to scale.</p>
+                <p>Along the way, I've co-authored papers at IEEE HPEC, Complex Networks, and in the journal Applied Network Science, and a preprint presented at ChapelCon '25. For me, the most exciting part of engineering is turning complex ideas into systems that are fast, reliable, and built to scale.</p>
             </div>
         </div>
     </section>
@@ -99,7 +99,7 @@
             <h3><a href="https://davidbader.net/publication/2026-dbb/" target="_blank" rel="noopener noreferrer">Scaling Exact Substructure Extraction Beyond the Five-Vertex Graphlet Wall</a></h3>
             <p>Mohammad Dindoost, <strong>Bartosz Bryg</strong>, David A. Bader</p>
             <p><em>IEEE High Performance Extreme Computing Conference (HPEC)</em>, 2026</p>
-            <p>Technical contributions: co-designed the code that turns exact motif counts into embeddings for graph neural networks, ran the full benchmark campaign, including comparisons against NetworkX and the Glasgow Subgraph Solver, and removed a scaling bottleneck to reach a 116× speedup on 128 cores.</p>
+            <p>Technical contributions: co-designed the code that turns exact motif counts into embeddings for graph neural networks, ran the full benchmark campaign, including comparisons against NetworkX and the Glasgow Subgraph Solver, and removed a scaling bottleneck to reach 116× over one core on 128 cores.</p>
             <div class="project-card-links">
                 <a href="https://davidbader.net/publication/2026-dbb/" target="_blank" rel="noopener noreferrer" class="proj-link proj-link--pdf"><i class="fas fa-file-alt"></i> Paper</a>
                 <a href="https://github.com/bartoszbryg/motif-mpnn" target="_blank" rel="noopener noreferrer" class="proj-link proj-link--github"><i class="fab fa-github"></i> Code</a>
@@ -132,7 +132,7 @@
         <div class="card">
             <h3><a href="https://chapel-lang.org/ChapelCon/2025/2025-10-08-Custom-Aggregators.pdf" target="_blank" rel="noopener noreferrer">Towards A General Aggregation Framework in Chapel</a></h3>
             <p>Oliver Alvarado Rodriguez, Engin Kayraklioglu, <strong>Bartosz Bryg</strong>, Mohammad Dindoost, David A. Bader, Brad Chamberlain</p>
-            <p><em>SC25-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis</em>, 2025</p>
+            <p><em>ChapelCon '25: The Chapel Event of the Year (presentation)</em>, October 7–10, 2025. Preprint.</p>
             <p>Technical contributions: co-implemented the multi-node BFS (76× faster than its previous version) and the aggregators, and ran the paper's benchmark campaign on an HPE Cray Supercomputing EX system.</p>
             <div class="project-card-links">
                 <a href="slides/Toward_A_General_Aggregation_Framework_In_Chapel.pdf" target="_blank" rel="noopener noreferrer" class="proj-link proj-link--pdf"><i class="fas fa-file-alt"></i> Paper (preprint)</a>
@@ -383,7 +383,7 @@
                     <a href="https://doi.org/10.1007/s41109-026-00818-y" target="_blank" rel="noopener noreferrer" class="external-link-icon" aria-label="Open paper"><i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
                     <h5>🌐 <strong>Well-Connected Communities (WCC) &amp; Connectivity Modifier</strong> — with Prof. Tandy Warnow's group at UIUC</h5>
                     <ul>
-                        <li>Built the distributed executor in C/Open MPI and Chapel for real-world graphs of up to 2.1 billion edges, and led its load-balancing design: the input is split across compute nodes so each node reads only its own balanced share, which cut subgraph construction from an hour to seconds.</li>
+                        <li>Built the distributed executor in C/Open MPI and Chapel for real-world graphs of up to 2.1 billion edges, and a file-based pipeline in which each compute node reads only its own share of the input, cutting subgraph construction from up to an hour to seconds; also led the study of its load balancing.</li>
                         <li>Integrated Arachne with the C++ libraries for Leiden community detection and VieCut minimum-cut computation, so Chapel and C++ code work together at scale.</li>
                         <li>Scaled well-connected community detection to graphs with over 2 billion edges in under 10 minutes on 128 cores.</li>
                     </ul>
@@ -417,7 +417,7 @@
                         <li>Co-designed the code that turns exact motif counts into embeddings for graph neural networks.</li>
                         <li>Ran the full experiment campaign showing that exact counts of 6- to 8-vertex cycles separate all 10 graph classes of the CSL benchmark, while the usual five-vertex features separate only 5.</li>
                         <li>Ran the full benchmark campaign, comparing our extraction against NetworkX and the Glasgow Subgraph Solver.</li>
-                        <li>Removed a scaling bottleneck by replacing a global lock with per-task buffers, taking cycle extraction from an 8-core ceiling to a 116× speedup on 128 cores with identical output.</li>
+                        <li>Removed a scaling bottleneck by replacing a global lock with per-task buffers, taking cycle extraction from an 8-core ceiling to 116× over one core on 128 cores, with identical output.</li>
                     </ul>
                     <div class="project-card-links">
                         <a href="https://davidbader.net/publication/2026-dbb/" target="_blank" rel="noopener noreferrer" class="proj-link proj-link--pdf"><i class="fas fa-file-alt"></i> Paper</a>
@@ -425,7 +425,7 @@
                     </div>
                 </div>
                 <div class="project-card">
-                    <h5>⚡ <strong>Aggregation Framework</strong> in Chapel — with Hewlett Packard Enterprise (HPE) (SC25-W)</h5>
+                    <h5>⚡ <strong>Aggregation Framework</strong> in Chapel — with Hewlett Packard Enterprise (HPE) (ChapelCon '25)</h5>
                     <ul>
                         <li>Co-developed, in pair programming, a multi-node BFS in Chapel that records visits in 64-bit bitmaps and batches small remote updates into fewer messages, 76× faster than its previous version.</li>
                         <li>Ran the paper's benchmark campaign for aggregated sparse-matrix construction on an HPE Cray Supercomputing EX system and an InfiniBand cluster.</li>
@@ -915,7 +915,7 @@
                 <div class="award-info">
                     <span class="award-tag award-tag--research"><i class="fas fa-flask"></i> Research Award</span>
                     <h3>Grace Hopper AI Research Institute Undergraduate Research Award</h3>
-                    <p>New Jersey Institute of Technology (funded by the U.S. National Science Foundation), 2025</p>
+                    <p>New Jersey Institute of Technology, 2025</p>
                     <p>Awarded by NJIT's Department of Data Science through the Grace Hopper AI Research Institute in recognition of research and academic excellence, to one of only two undergraduates across the Computer Science and Data Science departments. It funded my research on AI-enhanced graph pattern matching and cluster analysis for neural circuit discovery.</p>
                 </div>
                 <span class="award-year-badge">2025</span>
@@ -989,11 +989,11 @@
             <div class="award-row">
                 <div class="award-info">
                     <span class="award-tag award-tag--intl"><i class="fas fa-globe"></i> Scholarship</span>
-                    <h3>Marshal of Małopolska Voivodeship Scholarship</h3>
-                    <p>Before 2023</p>
-                    <p>Awarded to the top student in high school for the highest GPA and best academic achievements.</p>
+                    <h3>Małopolska St. John Paul II Scholarship for Masters of Education (Marshal's scholarship)</h3>
+                    <p>2023</p>
+                    <p>Awarded by the regional government of Małopolska for outstanding academic achievements in secondary school.</p>
                 </div>
-                <span class="award-year-badge">Before 2023</span>
+                <span class="award-year-badge">2023</span>
             </div>
         </div>
 
@@ -1045,7 +1045,7 @@
     <footer>
         <div class="container">
             <p>&copy; 2026 Bartosz Bryg. All rights reserved.</p>
-            <p class="footer-updated">Last updated: <span id="last-updated-date">November 30, 2026<!-- auto --></span></p>
+            <p class="footer-updated">Last updated: <span id="last-updated-date">December 02, 2026<!-- auto --></span></p>
         </div>
     </footer>
     <!-- RESEARCH NODE MODAL -->
